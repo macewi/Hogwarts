@@ -1,33 +1,26 @@
-import { useState,useEffect } from 'react'
+
+import HogwartsPeople from "./pages/HogwartsPeople"
+import {BrowserRouter,Routes,Route,Link} from "react-router"
 
 import './App.css'
 
 function App() {
-const [harryPotterData,setHarryPotterData]=useState([])
-const [loading,setLoading] = useState(true)
-
-useEffect(
-()=>
-  {fetch("https://hp-api.onrender.com/api/characters")
-.then(res=>res.json())
-.then(data=>{setHarryPotterData(data)
-  setLoading(false)
-}
-
-)},[]
-
-)
-
-
 
   return (
-    <>
-    {!loading ? 
-    <h1>{harryPotterData[0].name}</h1>:
-    "still loading"}
-      {console.log(harryPotterData[1])}
-      <img src={harryPotterData.length>0 && harryPotterData[1].image} alt ="harry's image"/>
-    </>
+<>
+
+
+    <BrowserRouter>
+    <Link to="/">home</Link>
+<Link to="/characters">characters</Link>
+    <Routes>
+      <Route path ="/" element = {<h1>home</h1> }/>
+      <Route path="/characters" element = {<HogwartsPeople/>}/>
+    </Routes>
+    
+    </BrowserRouter></>
+
+    
   )
 }
 
