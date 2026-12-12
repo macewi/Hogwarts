@@ -1,6 +1,10 @@
 
+import React from "react"
 import HogwartsPeople from "./pages/HogwartsPeople"
 import {BrowserRouter,Routes,Route,Link} from "react-router"
+import HogwartsPeopleDetail from "./pages/HogwartsPeopleDetail"
+import Home from "./pages/Home"
+import Layout from "./layout/Layout"
 
 import './App.css'
 
@@ -9,12 +13,14 @@ function App() {
   return (
 <>
     <BrowserRouter>
-    <Link to="/">home</Link>
-    <Link to="/characters">characters</Link>
 
     <Routes>
-      <Route path ="/" element = {<h1>home</h1> }/>
+      <Route element = {<Layout />}>
+      <Route path ="/" element = {<Home />}/>
       <Route path="/characters" element = {<HogwartsPeople/>}/>
+      <Route path="/characters/:id" element = {<HogwartsPeopleDetail/>}/>
+      </Route>
+      
 
     </Routes>
     </BrowserRouter></>

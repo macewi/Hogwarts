@@ -1,3 +1,11 @@
+body{
+margin:0px;
+display:flex;
+flex-direction: column;
+justify-content: space-between;
+
+}
+
 .each-group{
   display: flex;
   flex-direction: column;
@@ -29,4 +37,29 @@
 .each-house{
 font-weight: 200;
 font-size: 0.8rem;
+}
+
+.detail-info{
+  font-size: 100;
+  text-align: left;
+}
+
+.hogwarts-logo{
+  width: 100px;
+  
+}
+
+.header-group{
+  display:flex;
+justify-content: space-between;
+align-items: center;
+padding:20px;
+background-color: #AE0001;
+
+}
+
+.footer-group{
+  display:block;
+  height:200px;
+  background-color: #AE0001;
 }
