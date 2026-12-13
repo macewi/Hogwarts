@@ -1,11 +1,14 @@
 import React from "react"
-import Logo from "../assets/images/hogwarts castle.jpeg"
+import castle from "../assets/images/hogwarts castle.jpeg"
 
 export default function Home(){
 
     return(
         <>
-         <img src={Logo} alt="hogwarts logo"/>
+        
+            <img  className = "hero-image" src={castle} alt="hogwarts castle"/>
+        
+         
         </>
     )
 }

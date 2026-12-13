@@ -16,8 +16,8 @@ function App() {
     <Routes>
 
 
-      <Route element = {<Layout />}>
-      <Route path ="/" element = {<Home />}/>
+      <Route path ="/" element = {<Layout />}>
+      <Route index element = {<Home />}/>
       <Route path="characters" element = {<HogwartsPeople/>}/>
       <Route path="characters/:id" element = {<HogwartsPeopleDetail/>}/>
       </Route>

@@ -1,6 +1,6 @@
 import React from "react"
 import {Link} from "react-router"
-import logo from "../assets/images/hogwartsLogo.png"
+import logo from "../assets/images/hogwartsWhiteLogo.png"
 
 export default function HogwartsHeader(){
 
@@ -11,7 +11,7 @@ export default function HogwartsHeader(){
             <img className="hogwarts-logo"src={logo} alt="hogwarts logo" />
             </Link>
 
-            <Link to = "/characters">Characters</Link>
+            <Link className = "header-navigation-link-text" to = "/characters">CHARACTERS</Link>
         </div>
             
 

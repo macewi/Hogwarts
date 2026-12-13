@@ -1,5 +1,5 @@
 import React from "react"
-import {useParams} from "react-router"
+import {useParams,Link} from "react-router"
 import { charactersList } from "../assets/charactersData"
 import '../App.css'
 
@@ -13,11 +13,13 @@ let currentObject = {}
 charactersList.map(character=>{character.id===params.id?(currentObject=character.attributes):null})
 console.log(currentObject)
 return(
+<>
+<div className="full-character-detail-page">
+   
 
-
-    <div>
-        <img src={currentObject.image}/>
-        <h4>{currentObject.name}</h4>
+    <div className = "detail-card">
+        <img className = "detail-image" src={currentObject.image}/>
+        <h4 className="detail-heading">{currentObject.name}</h4>
         <div className="detail-info">
         <p className="detail-each-line">House: {currentObject.house}</p>
         <p className="detail-each-line">Height: {currentObject.height}</p>
@@ -25,9 +27,18 @@ return(
         <p className="detail-each-line">Wands: {currentObject.wands}</p>
 
         </div>
-        
-        
     </div>
+     <Link
+to=".."
+relative="path"
+className="back-to-all"
+>
+Back to All Characters
+</Link>
+</div>
+
+</>
+    
 
 )
 
