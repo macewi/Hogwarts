@@ -13,12 +13,13 @@ function App() {
   return (
 <>
     <BrowserRouter>
-
     <Routes>
+
+
       <Route element = {<Layout />}>
       <Route path ="/" element = {<Home />}/>
-      <Route path="/characters" element = {<HogwartsPeople/>}/>
-      <Route path="/characters/:id" element = {<HogwartsPeopleDetail/>}/>
+      <Route path="characters" element = {<HogwartsPeople/>}/>
+      <Route path="characters/:id" element = {<HogwartsPeopleDetail/>}/>
       </Route>
       
 

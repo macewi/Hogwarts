@@ -19,10 +19,10 @@ return(
         <img src={currentObject.image}/>
         <h4>{currentObject.name}</h4>
         <div className="detail-info">
-        <p>House: {currentObject.house}</p>
-        <p>Height: {currentObject.height}</p>
-        <p>Patronus: {currentObject.patronus}</p>
-        <p>Wands: {currentObject.wands}</p>
+        <p className="detail-each-line">House: {currentObject.house}</p>
+        <p className="detail-each-line">Height: {currentObject.height}</p>
+        <p className="detail-each-line">Patronus: {currentObject.patronus}</p>
+        <p className="detail-each-line">Wands: {currentObject.wands}</p>
 
         </div>
         

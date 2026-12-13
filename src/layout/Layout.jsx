@@ -7,9 +7,12 @@ export default function Layout(){
 
 return(
     <>
+    <div className = "full-layout">
         <HogwartsHeader />
         <Outlet />
         <Footer />
+    </div>
+        
     </>
 )
 

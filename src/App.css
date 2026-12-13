@@ -1,9 +1,16 @@
-body{
-margin:0px;
-display:flex;
-flex-direction: column;
-justify-content: space-between;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
 
+.full-layout{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border:black solid;
+  height:100vh;
 }
 
 .each-group{
@@ -13,35 +20,46 @@ justify-content: space-between;
   background-color: azure;
   width: 100px;
   color: black;
+  text-decoration: none;
 
 
 }
 .each-image{
   width: auto;
   height: 100px;
-  margin:0px
+  margin:0px;
+  filter:grayscale(100%);
+  width:100%;
+  height:100px;
+  object-fit: cover;
 }
 
 .page{
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap:10px
-
+  gap:10px;
+overflow:hidden;
+overflow-y: auto;
+padding:0px 20px;
 }
 
 .each-name{
-  font-size:0.9rem ;
+  font-size:0.6rem ;
 }
 
-.each-house{
-font-weight: 200;
-font-size: 0.8rem;
-}
+
 
 .detail-info{
-  font-size: 100;
+  font-size:0.8rem;
   text-align: left;
+  margin:0;
+}
+
+.detail-each-line{
+  margin:0px;
+  /* border:solid black; */
+  padding:0px;
 }
 
 .hogwarts-logo{
@@ -50,16 +68,19 @@ font-size: 0.8rem;
 }
 
 .header-group{
-  display:flex;
+display:flex;
 justify-content: space-between;
 align-items: center;
 padding:20px;
-background-color: #AE0001;
+background-color: #E2E4E6;
+flex-shrink: 0;
 
 }
 
 .footer-group{
-  display:block;
-  height:200px;
-  background-color: #AE0001;
+  display:flex;
+justify-content: center;
+padding:20px;
+flex-shrink: 0;
+  background-color: #E2E4E6;
 }
