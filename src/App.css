@@ -115,12 +115,12 @@ flex-direction: column;
   /* border: solid black; */
 }
 .detail-image{
-  width:100%;
-  height:auto;
-  object-fit: cover;
+  margin:0px;
+  height:300px;
+  object-fit:contain ;
   object-position: top;
+  background-color: #dfdadc;
   /* border: solid black; */
-
 }
 .detail-heading{
   font-family: lumos;
