@@ -28,13 +28,13 @@ return(
 
         </div>
     </div>
-     <Link
-to=".."
-relative="path"
-className="back-to-all"
->
-Back to All Characters
-</Link>
+        <Link
+    to=".."
+    relative="path"
+    className="back-to-all"
+    >
+    Back to All Characters
+    </Link>
 </div>
 
 </>
